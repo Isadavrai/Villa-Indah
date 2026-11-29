@@ -81,7 +81,7 @@ Object.assign(copy.es,{mapHeading:"Ubicación",mapRoute:"Cómo llegar"});
 
 // Concise editorial copy, shared with the static Russian fallback.
 Object.assign(copy.ru,{
-  "hero": "Вилла с собственным бассейном в Улувату",
+  "hero": "Частная вилла с собственным бассейном в Улувату",
   "discover": "Обзор виллы",
   "welcome": "VILLA INDAH",
   "introTitle": "Дом для отдыха с близкими",
@@ -121,7 +121,7 @@ Object.assign(copy.ru,{
   "confirmPersonally": "Сообщите даты и состав компании. Мы уточним доступность виллы и условия проживания."
 });
 Object.assign(copy.en,{
-  "hero": "A private pool villa in Uluwatu",
+  "hero": "A private villa with its own pool in Uluwatu",
   "discover": "Villa overview",
   "welcome": "VILLA INDAH",
   "introTitle": "A home to share with family and friends",
@@ -159,7 +159,7 @@ Object.assign(copy.en,{
   "confirmPersonally": "Share your dates and group size. We’ll confirm availability and the terms of your stay."
 });
 Object.assign(copy.es,{
-  "hero": "Una villa con piscina privada en Uluwatu",
+  "hero": "Una villa privada con piscina propia en Uluwatu",
   "discover": "Conoce la villa",
   "welcome": "VILLA INDAH",
   "introTitle": "Una casa para compartir con los tuyos",
