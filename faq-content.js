@@ -44,6 +44,13 @@ const faqContent={
       "needsConfirmation": false
     },
     {
+      "id": "q23",
+      "category": "resort",
+      "question": "Есть ли на территории резорта Kids Garden?",
+      "answer": "Да, на территории резорта есть Kids Garden, который работает без выходных.",
+      "needsConfirmation": false
+    },
+    {
       "id": "q11",
       "category": "stay",
       "question": "Включены ли уборка и смена белья?",
@@ -120,6 +127,13 @@ const faqContent={
       "category": "resort",
       "question": "Are restaurants and spa treatments included?",
       "answer": "Restaurants, drinks, spa treatments and other additional services are charged separately.",
+      "needsConfirmation": false
+    },
+    {
+      "id": "q23",
+      "category": "resort",
+      "question": "Is there a Kids Garden at the resort?",
+      "answer": "Yes, the resort has a Kids Garden that is open every day.",
       "needsConfirmation": false
     },
     {
@@ -202,6 +216,13 @@ const faqContent={
       "needsConfirmation": false
     },
     {
+      "id": "q23",
+      "category": "resort",
+      "question": "¿Hay un Kids Garden en el resort?",
+      "answer": "Sí, el resort cuenta con un Kids Garden que abre todos los días.",
+      "needsConfirmation": false
+    },
+    {
       "id": "q11",
       "category": "stay",
       "question": "¿Están incluidos la limpieza y el cambio de sábanas?",
@@ -244,7 +265,7 @@ const faqUi={
     "faqTitle": "Частые вопросы",
     "faqDescription": "О вилле, услугах курорта и условиях бронирования.",
     "faqTop": "Основные вопросы",
-    "faqAll": "Все 11 вопросов",
+    "faqAll": "Все 12 вопросов",
     "faqLess": "Показать основные вопросы",
     "faqOtherTitle": "Остались вопросы?",
     "faqOtherCopy": "Напишите нам, чтобы уточнить условия и доступность на ваши даты.",
@@ -262,7 +283,7 @@ const faqUi={
     "faqTitle": "Frequently asked questions",
     "faqDescription": "About the villa, resort facilities and booking terms.",
     "faqTop": "Essential questions",
-    "faqAll": "View all 11 questions",
+    "faqAll": "View all 12 questions",
     "faqLess": "Show essential questions",
     "faqOtherTitle": "Have another question?",
     "faqOtherCopy": "Contact us to discuss the details and availability for your dates.",
@@ -280,7 +301,7 @@ const faqUi={
     "faqTitle": "Preguntas frecuentes",
     "faqDescription": "Sobre la villa, los servicios del resort y las condiciones de reserva.",
     "faqTop": "Preguntas principales",
-    "faqAll": "Ver las 11 preguntas",
+    "faqAll": "Ver las 12 preguntas",
     "faqLess": "Ver preguntas principales",
     "faqOtherTitle": "¿Tenéis otra pregunta?",
     "faqOtherCopy": "Contactad para consultar los detalles y la disponibilidad para vuestras fechas.",
@@ -294,5 +315,5 @@ const faqUi={
     }
   }
 };
-const faqPreviewIds=["q01", "q04", "q07", "q15", "q18", "q03", "q11", "q13"];
+const faqPreviewIds=["q01", "q04", "q07", "q15", "q18", "q03", "q11", "q13", "q23"];
 for(const [language,ui] of Object.entries(faqUi)){const {categories,...labels}=ui;Object.assign(copy[language],labels)}
