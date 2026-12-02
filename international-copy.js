@@ -362,3 +362,5 @@ for(const [i,l] of intlLanguages.entries()){
  for(const row of intlRoomRows) roomLabels[row[0]][l]=row[i+1];
  for(const p of photos) p.alt[l]=roomLabels[p.roomId][l];
 }
+
+Object.assign(copy.en,{emailLabel:"Email"});Object.assign(copy.ru,{emailLabel:"Email"});Object.assign(copy.es,{emailLabel:"Correo electrónico"});Object.assign(copy.hi,{emailLabel:"ईमेल"});Object.assign(copy["zh-Hans"],{emailLabel:"电子邮件"});Object.assign(copy.ja,{emailLabel:"メールアドレス"});
