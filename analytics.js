@@ -7,7 +7,7 @@ window.indahAnalytics=(()=>{
  window.gtag=gtag;window['ga-disable-'+id]=true;
  const denied={analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'};
  gtag('consent','default',denied);
- function parameters(){return {send_to:id,page_location:villaConfig.productionUrl,page_referrer:'',page_title:'Villa Indah',language:['ru','en','es'].includes(document.documentElement.lang)?document.documentElement.lang:'ru'}}
+ function parameters(){return {send_to:id,page_location:villaConfig.productionUrl,page_referrer:'',page_title:'Villa Indah',language:['ru','en','es','hi','zh-Hans','ja'].includes(document.documentElement.lang)?document.documentElement.lang:'en'}}
  function emit(name){if(allowed&&ready)gtag('event',name,parameters())}
  function start(){
   if(!allowed||!ready)return;

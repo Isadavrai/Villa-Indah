@@ -524,3 +524,12 @@ body:has(#enquiry-form:focus-within) #festive-monkey,body:has(#main-nav.open) #f
 .direct-contact .contact-socials a:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:2px}
 @media(max-width:700px){.direct-contact .contact-socials{gap:2px 0;max-width:300px}}
 @media(prefers-reduced-motion:reduce){.direct-contact .contact-socials a{transition:none}}
+
+/* Six language choices in their own row, without squeezing the brand or navigation. */
+#site-header .languages{grid-column:1/-1;grid-row:2;justify-self:center;align-self:center;justify-content:center;gap:4px;margin:0;max-width:100%;white-space:nowrap}
+#site-header .languages button{font-size:12px;font-weight:500;min-width:36px;min-height:36px;padding:4px 5px;white-space:nowrap}
+#site-header .languages button[lang="zh-Hans"],#site-header .languages button[lang="ja"]{min-width:44px}
+@media(min-width:701px){#site-header,#site-header.scrolled{height:124px;grid-template-rows:minmax(0,1fr) 36px;row-gap:2px;padding-top:10px;padding-bottom:5px}.hero{margin-top:124px;height:calc(100svh - 124px)}html{scroll-padding-top:134px}}
+@media(max-width:700px){#site-header,#site-header.scrolled{height:116px;grid-template-rows:minmax(0,1fr) 36px;row-gap:2px;padding-top:8px;padding-bottom:4px}.hero{margin-top:116px;height:calc(100svh - 116px)}html{scroll-padding-top:126px}#site-header .languages{gap:3px}#site-header .languages button{font-size:12px;min-width:36px;padding:4px 4px}}
+html[lang="hi"] body{font-family:Arial,"Noto Sans Devanagari","Devanagari Sangam MN",sans-serif}html[lang="zh-Hans"] body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}html[lang="ja"] body{font-family:"Hiragino Sans","Yu Gothic","Noto Sans CJK JP",sans-serif}
+html[lang="hi"] h1,html[lang="hi"] h2,html[lang="hi"] h3,html[lang="zh-Hans"] h1,html[lang="zh-Hans"] h2,html[lang="zh-Hans"] h3,html[lang="ja"] h1,html[lang="ja"] h2,html[lang="ja"] h3{font-family:inherit;letter-spacing:normal}
