@@ -1,11 +1,11 @@
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-let lang='ru';try{lang=localStorage.getItem('indah-language')||'ru'}catch{}if(!copy[lang])lang='ru';
+let lang='en';
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let faqExpanded=false,formStatusKey='',enquirySending=false,bookingFormStarted=false;
 let filter='Master Bedroom',expanded=false,visiblePhotos=[],currentPhoto=0,lastGalleryFocus;
 const lightbox=$('#lightbox'),form=$('#enquiry-form'),errorBox=$('#form-error');
 function t(key){return copy[lang][key]||key}
-function setLanguage(value){lang=copy[value]?value:'ru';document.documentElement.lang=lang;$$('[data-i]').forEach(el=>el.textContent=t(el.dataset.i));$$('[data-lang]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.lang===lang)));document.title='Private Villa Indah · '+({ru:'Улувату, Бали',en:'Uluwatu, Bali',es:'Uluwatu, Bali'}[lang]);$('meta[name=description]').content=copy[lang].intro;$$('[data-alt]').forEach(img=>{img.alt=copy[lang][img.dataset.alt]||roomIdLabel(lang,img.dataset.room)});renderFilters();renderGallery();renderFaq();renderPhoneCountries();if(villaConfig.mapsDirectionsUrl&&!villaConfig.mapsEmbedUrl)$('#map-pending').textContent=t('mapLinkNote');if($('#map-container iframe'))$('#map-container iframe').title=t('mapHeading');if(lightbox.open)showPhoto(currentPhoto);errorBox.textContent='';updateMonkeyControl();updatePrivacyLanguage();if(formStatusKey)$('#form-status').textContent=t(formStatusKey);try{localStorage.setItem('indah-language',lang)}catch{}}
+function setLanguage(value){lang=copy[value]?value:'en';document.documentElement.lang=lang;$$('[data-i]').forEach(el=>el.textContent=t(el.dataset.i));$$('[data-lang]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.lang===lang)));document.title='Private Villa Indah · '+({ru:'Улувату, Бали',en:'Uluwatu, Bali',es:'Uluwatu, Bali'}[lang]);$('meta[name=description]').content=copy[lang].intro;$$('[data-alt]').forEach(img=>{img.alt=copy[lang][img.dataset.alt]||roomIdLabel(lang,img.dataset.room)});renderFilters();renderGallery();renderFaq();renderPhoneCountries();if(villaConfig.mapsDirectionsUrl&&!villaConfig.mapsEmbedUrl)$('#map-pending').textContent=t('mapLinkNote');if($('#map-container iframe'))$('#map-container iframe').title=t('mapHeading');if(lightbox.open)showPhoto(currentPhoto);errorBox.textContent='';updateMonkeyControl();updatePrivacyLanguage();if(formStatusKey)$('#form-status').textContent=t(formStatusKey);try{localStorage.setItem('indah-language',lang)}catch{}}
 $$('[data-lang]').forEach(el=>el.addEventListener('click',()=>setLanguage(el.dataset.lang)));
 $('#year').textContent=new Date().getFullYear();
 // Navigation, with native links remaining usable without JavaScript.
@@ -93,8 +93,8 @@ form.addEventListener('submit',async e=>{
  finally{clearTimeout(timeout);enquirySending=false;submit.disabled=false;form.setAttribute('aria-busy','false')}
 });
 if(villaConfig.telegramUsername&&/^[A-Za-z0-9_]{5,32}$/.test(villaConfig.telegramUsername)){
- const telegram=$('#telegram-action');telegram.href='https://t.me/'+villaConfig.telegramUsername;
- telegram.addEventListener('click',()=>window.indahAnalytics.track('click_telegram'));
+ const telegram=$('.contact-socials a[aria-label="Telegram"]');if(telegram){telegram.href='https://t.me/'+villaConfig.telegramUsername;
+ telegram.addEventListener('click',()=>window.indahAnalytics.track('click_telegram'));}
 }
 $$('a[href^="mailto:"]').forEach(a=>a.addEventListener('click',()=>window.indahAnalytics.track('click_email')));
 // Optional video: no request until a real source is configured; static poster otherwise.
