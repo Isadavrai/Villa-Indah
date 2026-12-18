@@ -533,3 +533,7 @@ body:has(#enquiry-form:focus-within) #festive-monkey,body:has(#main-nav.open) #f
 @media(max-width:700px){#site-header,#site-header.scrolled{height:116px;grid-template-rows:minmax(0,1fr) 36px;row-gap:2px;padding-top:8px;padding-bottom:4px}.hero{margin-top:116px;height:calc(100svh - 116px)}html{scroll-padding-top:126px}#site-header .languages{gap:3px}#site-header .languages button{font-size:12px;min-width:36px;padding:4px 4px}}
 html[lang="hi"] body{font-family:Arial,"Noto Sans Devanagari","Devanagari Sangam MN",sans-serif}html[lang="zh-Hans"] body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}html[lang="ja"] body{font-family:"Hiragino Sans","Yu Gothic","Noto Sans CJK JP",sans-serif}
 html[lang="hi"] h1,html[lang="hi"] h2,html[lang="hi"] h3,html[lang="zh-Hans"] h1,html[lang="zh-Hans"] h2,html[lang="zh-Hans"] h3,html[lang="ja"] h1,html[lang="ja"] h2,html[lang="ja"] h3{font-family:inherit;letter-spacing:normal}
+/* Keep footer links aligned regardless of translation length. */
+footer .legal-links{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px 24px;align-items:start}
+footer .legal-links>a,footer .legal-links>button{display:block;min-width:0;min-height:44px;margin:0;padding:10px 0;text-align:left;font:inherit;font-size:14px;line-height:1.5;white-space:normal;overflow-wrap:anywhere}
+@media(max-width:700px){footer .legal-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}}
